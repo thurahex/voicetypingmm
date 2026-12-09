@@ -34,7 +34,7 @@ public final class SetupActivity extends Activity {
         int width = getResources().getConfiguration().screenWidthDp;
         scroll.addView(page, new android.widget.FrameLayout.LayoutParams(width > 640 ? dp(640) : -1, -2, Gravity.CENTER_HORIZONTAL));
         setContentView(scroll);
-        heading(page, "Local Voice Keyboard", 30);
+        heading(page, getApplicationInfo().loadLabel(getPackageManager()).toString(), 30);
         label(page, "မြန်မာ  ·  Offline", 16);
 
         SharedPreferences preferences = KeyboardPreferences.get(this);
