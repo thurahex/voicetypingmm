@@ -1,0 +1,7 @@
+/.build/
+/dist/
+/local.properties
+/website/
+*.jks
+*.keystore
+*.p12

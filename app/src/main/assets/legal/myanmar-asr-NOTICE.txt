@@ -1,0 +1,8 @@
+Myanmar ASR by freococo, distributed under Apache License 2.0.
+Original model: https://huggingface.co/freococo/myanmar_asr (revision e40d48e).
+ONNX export by thura2: https://huggingface.co/thura2/freococo-myanmar-asr-onnx
+(revision e5041e673745d9fcd62872710820c22d8ccb9307).
+Modified for Local Voice Keyboard: dynamic, per-channel INT8 quantization
+of constant matrix multiplications in the Conformer blocks. The feature
+projection and CTC output head retain the export's floating-point precision.
+Vocabulary copied unchanged. The Apache License is included as LICENSE.
