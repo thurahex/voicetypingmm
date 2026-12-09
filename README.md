@@ -1,10 +1,10 @@
-# Local Voice Keyboard
+# VoiceTypeMM
 
 An Android input method for offline Burmese dictation, powered by [Myanmar ASR](https://huggingface.co/freococo/myanmar_asr).
 
 ## Install and use
 
-1. Install [the ARM64 APK](dist/LocalVoiceKeyboard-arm64-v8a.apk) on a 64-bit ARM phone running Android 8 or later. This development build is signed with a local debug key.
+1. Open the [VoiceTypeMM v0.8.0 GitHub release](https://github.com/thurahex/voicetypingmm/releases/tag/v0.8.0). Under **Assets**, download the ARM64 APK and install it on a 64-bit ARM phone running Android 8 or later.
 2. Open **Local Voice Keyboard** and allow microphone access. The Burmese speech model is bundled in the APK.
 3. Tap **Enable keyboard in Android settings**, then use **Choose keyboard** to select it.
 4. In a text field, tap **Speak**. The preview updates as phrases are recognized. 
